@@ -11,7 +11,7 @@ Oberta de Catalunya (UOC).
 
 ## Methodology
 
-- Data preprocessing and cleaning. (given)
+- Data preprocessing and cleaning (given).
 - Exploratory data analysis.
 - Statistical association analysis.
 - Insight selection and narrative design.
@@ -19,7 +19,7 @@ Oberta de Catalunya (UOC).
 
 ## Interactive visualisation
 
-[Explore the visualisation](URL_GITHUB_PAGES)
+[Explore the visualisation](https://yagoraymond.github.io/HotelBookingStorytelling/)
 
 ## Tools
 
